@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Valentine Agu — Aspiring AI Engineer and Software Developer" width="100%" />
+<img src="./banner.svg" alt="Okechukwu Agu — AI Engineer" width="100%" />
 
 <br /><br />
 
 <a href="https://github.com/oke-c-web"><img src="https://img.shields.io/badge/GitHub-oke--c--web-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/valentine-agu-58b61739b"><img src="https://img.shields.io/badge/LinkedIn-Valentine_Agu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/valentine-agu-58b61739b"><img src="https://img.shields.io/badge/LinkedIn-Okechukwu_Agu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/valentine26457"><img src="https://img.shields.io/badge/X-valentine26457-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://www.tiktok.com/@okcvalentine"><img src="https://img.shields.io/badge/TikTok-okcvalentine-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 <a href="mailto:aguval007@gmail.com"><img src="https://img.shields.io/badge/Email-aguval007@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
