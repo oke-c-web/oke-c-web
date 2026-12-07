@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Live GitHub activity for oke-c-web">
+<defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#0d1a2d"/></linearGradient></defs>
+<rect width="900" height="300" rx="14" fill="url(#card)" stroke="#21262d"/>
+<rect x="0" y="0" width="900" height="4" rx="2" fill="#388bfd"/>
+<text x="40" y="46" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#388bfd">LIVE ACTIVITY</text>
+<text x="860" y="46" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#6e7681">updated 07 Dec 2026, 01:03 UTC</text>
+<text x="40" y="106" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#e6edf3">22</text>
+<text x="40" y="130" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#8b949e">REPOSITORIES</text>
+<text x="250" y="106" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#e6edf3">7</text>
+<text x="250" y="130" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#8b949e">STARS EARNED</text>
+<text x="460" y="106" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#e6edf3">37</text>
+<text x="460" y="130" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#8b949e">FOLLOWERS</text>
+<text x="670" y="106" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#e6edf3">54</text>
+<text x="670" y="130" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#8b949e">CONTRIBUTIONS, 30D</text>
+<line x1="40" y1="156" x2="860" y2="156" stroke="#21262d"/>
+<text x="40" y="186" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#8b949e">CONTRIBUTIONS, LAST 12 WEEKS</text>
+<rect x="40" y="254.0" width="24" height="4.0" rx="3" fill="#388bfd" fill-opacity="0.47"/>
+<rect x="77" y="253.4" width="24" height="4.6" rx="3" fill="#388bfd" fill-opacity="0.49"/>
+<rect x="114" y="253.4" width="24" height="4.6" rx="3" fill="#388bfd" fill-opacity="0.49"/>
+<rect x="151" y="239.4" width="24" height="18.6" rx="3" fill="#388bfd" fill-opacity="0.63"/>
+<rect x="188" y="254.0" width="24" height="4.0" rx="3" fill="#388bfd" fill-opacity="0.45"/>
+<rect x="225" y="230.2" width="24" height="27.8" rx="3" fill="#388bfd" fill-opacity="0.71"/>
+<rect x="262" y="223.2" width="24" height="34.8" rx="3" fill="#388bfd" fill-opacity="0.78"/>
+<rect x="299" y="254.0" width="24" height="4.0" rx="3" fill="#388bfd" fill-opacity="0.47"/>
+<rect x="336" y="237.1" width="24" height="20.9" rx="3" fill="#388bfd" fill-opacity="0.65"/>
+<rect x="373" y="220.9" width="24" height="37.1" rx="3" fill="#388bfd" fill-opacity="0.80"/>
+<rect x="410" y="248.7" width="24" height="9.3" rx="3" fill="#388bfd" fill-opacity="0.54"/>
+<rect x="447" y="200.0" width="24" height="58.0" rx="3" fill="#388bfd" fill-opacity="1.00"/>
+<text x="40" y="282" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#6e7681">95 contributions in this window</text>
+<text x="520" y="186" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#8b949e">REPOS BY LANGUAGE</text>
+<circle cx="527" cy="206" r="4.5" fill="#00ADD8"/>
+<text x="545" y="210" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#e6edf3">Go</text>
+<text x="860" y="210" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">7 of 18</text>
+<circle cx="527" cy="230" r="4.5" fill="#3776AB"/>
+<text x="545" y="234" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#e6edf3">Python</text>
+<text x="860" y="234" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">7 of 18</text>
+<circle cx="527" cy="254" r="4.5" fill="#F7DF1E"/>
+<text x="545" y="258" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#e6edf3">JavaScript</text>
+<text x="860" y="258" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">3 of 18</text>
+<circle cx="527" cy="278" r="4.5" fill="#3178C6"/>
+<text x="545" y="282" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#e6edf3">TypeScript</text>
+<text x="860" y="282" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">1 of 18</text>
+</svg>
