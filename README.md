@@ -9,7 +9,7 @@
 <a href="https://x.com/valentine26457"><img src="https://img.shields.io/badge/X-valentine26457-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://www.tiktok.com/@okcvalentine"><img src="https://img.shields.io/badge/TikTok-okcvalentine-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 <a href="mailto:aguval007@gmail.com"><img src="https://img.shields.io/badge/Email-aguval007@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/oke-c-web/portfolio"><img src="https://img.shields.io/badge/Portfolio-Repository-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+<a href="https://valentine-agu-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Live_Site-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 <br /><br />
 
@@ -93,12 +93,15 @@ support, correct status codes and a tested HTTP layer.
 
 `Go` · `net/http` · `html/template`
 
-### [Portfolio](https://github.com/oke-c-web/portfolio) <img src="https://img.shields.io/badge/status-built_not_deployed-d29922?style=flat-square" alt="built, not deployed" />
+### [Portfolio](https://valentine-agu-portfolio.onrender.com) <img src="https://img.shields.io/badge/status-live-2ea043?style=flat-square" alt="live" />
 
 My developer portfolio in Next.js and TypeScript: dark interface, accessible markup, SEO
-metadata and a contact form wired to a real email provider.
+metadata and a contact form wired to a real email provider. Deployed and live, source in
+[portfolio](https://github.com/oke-c-web/portfolio).
 
 `TypeScript` · `Next.js`
+
+[**valentine-agu-portfolio.onrender.com**](https://valentine-agu-portfolio.onrender.com)
 
 ### [go-reloaded](https://github.com/oke-c-web/go-reloaded) <img src="https://img.shields.io/badge/status-complete-2ea043?style=flat-square" alt="complete" />
 
@@ -142,7 +145,8 @@ GitHub's own badges are earned, not set, so here is what I have actually done:
 <div align="center">
 
 **Benue State, Nigeria** · [aguval007@gmail.com](mailto:aguval007@gmail.com) ·
-[LinkedIn](https://www.linkedin.com/in/valentine-agu-58b61739b)
+[LinkedIn](https://www.linkedin.com/in/valentine-agu-58b61739b) ·
+[Portfolio](https://valentine-agu-portfolio.onrender.com)
 
 <sub>Activity card rebuilt daily by a GitHub Action in this repo.</sub>
 
