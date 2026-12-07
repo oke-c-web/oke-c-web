@@ -7,7 +7,7 @@
 <a href="https://github.com/oke-c-web"><img src="https://img.shields.io/badge/GitHub-oke--c--web-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/valentine-agu-58b61739b"><img src="https://img.shields.io/badge/LinkedIn-Valentine_Agu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:aguval007@gmail.com"><img src="https://img.shields.io/badge/Email-aguval007@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/oke-c-web/portfolio"><img src="https://img.shields.io/badge/Portfolio-Repository-238636?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/oke-c-web/portfolio"><img src="https://img.shields.io/badge/Portfolio-Repository-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
