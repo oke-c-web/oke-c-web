@@ -6,6 +6,8 @@
 
 <a href="https://github.com/oke-c-web"><img src="https://img.shields.io/badge/GitHub-oke--c--web-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/valentine-agu-58b61739b"><img src="https://img.shields.io/badge/LinkedIn-Valentine_Agu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/valentine26457"><img src="https://img.shields.io/badge/X-valentine26457-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.tiktok.com/@okcvalentine"><img src="https://img.shields.io/badge/TikTok-okcvalentine-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 <a href="mailto:aguval007@gmail.com"><img src="https://img.shields.io/badge/Email-aguval007@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/oke-c-web/portfolio"><img src="https://img.shields.io/badge/Portfolio-Repository-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
 
@@ -89,6 +91,15 @@ piscine exercise set.
 
 [learning-python](https://github.com/oke-c-web/learning-python) holds my ongoing work on
 fundamentals, chatbot experiments and a units-conversion CLI.
+
+## Achievements
+
+GitHub's own badges are earned, not set, so here is what I have actually done:
+
+- **22 public repositories** since March 2026, several of them complete applications rather than exercises
+- **RAG Chatbot starred by other developers** (3 stars), the project closest to my AI engineering work
+- **Completed the Go piscine**: 70+ exercises written from scratch against fixed signatures, no dependencies
+- **Self-taught across two languages**: Go first, then Python
 
 ---
 
