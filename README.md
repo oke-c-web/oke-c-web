@@ -63,4 +63,6 @@ piscine exercise set.
 
 ## Reach me
 
-[LinkedIn](https://www.linkedin.com/in/valentine-agu-58b61739b)
+[LinkedIn](https://www.linkedin.com/in/valentine-agu-58b61739b) · [aguval007@gmail.com](mailto:aguval007@gmail.com)
+
+Ebonyi State, Nigeria
