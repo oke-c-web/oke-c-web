@@ -52,12 +52,13 @@ CLI.
 
 ### Go track
 
+[ascii-art-web](https://github.com/oke-c-web/ascii-art-web) ·
 [go-reloaded](https://github.com/oke-c-web/go-reloaded) ·
 [cli-app](https://github.com/oke-c-web/cli-app) ·
 [piscine-go](https://github.com/oke-c-web/piscine-go)
 
-A text-processing engine with unit tests, a conference booking CLI, and the full Go
-piscine exercise set.
+An ASCII art web server in three banners, a text-processing engine with unit tests, a
+conference booking CLI, and the full Go piscine exercise set.
 
 `Go`
 
@@ -65,4 +66,4 @@ piscine exercise set.
 
 [LinkedIn](https://www.linkedin.com/in/valentine-agu-58b61739b) · [aguval007@gmail.com](mailto:aguval007@gmail.com)
 
-Ebonyi State, Nigeria
+Benue State, Nigeria
